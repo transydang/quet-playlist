@@ -1,0 +1,907 @@
+{
+ "phien_ban": 1,
+ "cap_nhat_luc": "2026-12-24 02:18",
+ "so_playlist": 100,
+ "playlists": {
+  "PLTqRappfcb5M": {
+   "ten": "Intensamente 2 (2024)",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 74,
+   "con_hien": 74,
+   "link": "https://www.youtube.com/playlist?list=PLTqRappfcb5M",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLBeRRoAUKjGo": {
+   "ten": "El rey leon 2019",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 57,
+   "con_hien": 57,
+   "link": "https://www.youtube.com/playlist?list=PLBeRRoAUKjGo",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLG7wfwDKSm_I": {
+   "ten": "Toy Story 5",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 106,
+   "con_hien": 106,
+   "link": "https://www.youtube.com/playlist?list=PLG7wfwDKSm_I",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLdv4r-wM95Zc": {
+   "ten": "Un Jefe en Pañales 1",
+   "bi_xoa": 1,
+   "uoc_tinh": false,
+   "tong": 70,
+   "con_hien": 69,
+   "link": "https://www.youtube.com/playlist?list=PLdv4r-wM95Zc",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLbZJz_O2DiPc": {
+   "ten": "Zootopia 1 (2016)",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 91,
+   "con_hien": 91,
+   "link": "https://www.youtube.com/playlist?list=PLbZJz_O2DiPc",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLFc00-Zl3aBA": {
+   "ten": "Encanto (2021)",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 89,
+   "con_hien": 89,
+   "link": "https://www.youtube.com/playlist?list=PLFc00-Zl3aBA",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLDEBQDq2sKn4": {
+   "ten": "Toy Story 1",
+   "bi_xoa": 5,
+   "uoc_tinh": false,
+   "tong": 75,
+   "con_hien": 70,
+   "link": "https://www.youtube.com/playlist?list=PLDEBQDq2sKn4",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLKgMX0zWXXF8": {
+   "ten": "Super Mario Galaxy La Película (2026)",
+   "bi_xoa": 1,
+   "uoc_tinh": false,
+   "tong": 93,
+   "con_hien": 92,
+   "link": "https://www.youtube.com/playlist?list=PLKgMX0zWXXF8",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLJrPvEGE8Nsc": {
+   "ten": "Moana 2 (2024)",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 47,
+   "con_hien": 47,
+   "link": "https://www.youtube.com/playlist?list=PLJrPvEGE8Nsc",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLUnpO3cV06UI": {
+   "ten": "Minions & Monstruos",
+   "bi_xoa": 1,
+   "uoc_tinh": false,
+   "tong": 86,
+   "con_hien": 85,
+   "link": "https://www.youtube.com/playlist?list=PLUnpO3cV06UI",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLVPT1BUAFg3Y": {
+   "ten": "Coraline Y La Puerta Secreta",
+   "bi_xoa": 37,
+   "uoc_tinh": false,
+   "tong": 91,
+   "con_hien": 54,
+   "link": "https://www.youtube.com/playlist?list=PLVPT1BUAFg3Y",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLQ8f5tv0EG60": {
+   "ten": "Hotel Transylvania 2 (2015)",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 83,
+   "con_hien": 83,
+   "link": "https://www.youtube.com/playlist?list=PLQ8f5tv0EG60",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLPk1_2MxWp7k": {
+   "ten": "Hotel Transylvania 3",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 80,
+   "con_hien": 80,
+   "link": "https://www.youtube.com/playlist?list=PLPk1_2MxWp7k",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLAlEbfdr-sT4": {
+   "ten": "Hotel Transylvania 1 (2012)",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 117,
+   "con_hien": 117,
+   "link": "https://www.youtube.com/playlist?list=PLAlEbfdr-sT4",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLGH8TX1pKqB0": {
+   "ten": "Megamente (2010)",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 92,
+   "con_hien": 92,
+   "link": "https://www.youtube.com/playlist?list=PLGH8TX1pKqB0",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLDZO3j2duRCk": {
+   "ten": "Intercambiados (2026)",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 76,
+   "con_hien": 76,
+   "link": "https://www.youtube.com/playlist?list=PLDZO3j2duRCk",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLSIqOBzTm27g": {
+   "ten": "La Era de Hielo 3",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 68,
+   "con_hien": 68,
+   "link": "https://www.youtube.com/playlist?list=PLSIqOBzTm27g",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLOn8fJdD0bPI": {
+   "ten": "Toy Story 4",
+   "bi_xoa": 2,
+   "uoc_tinh": false,
+   "tong": 32,
+   "con_hien": 30,
+   "link": "https://www.youtube.com/playlist?list=PLOn8fJdD0bPI",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLT8w1Y5MYk68": {
+   "ten": "Toy Story 2 (1999)",
+   "bi_xoa": 4,
+   "uoc_tinh": false,
+   "tong": 94,
+   "con_hien": 90,
+   "link": "https://www.youtube.com/playlist?list=PLT8w1Y5MYk68",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLBMEqAxpQLFk": {
+   "ten": "La Novia Cadáver",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 96,
+   "con_hien": 96,
+   "link": "https://www.youtube.com/playlist?list=PLBMEqAxpQLFk",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLL4jrJNKkdys": {
+   "ten": "GOAT: La cabra que cambió el juego (2026)",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 94,
+   "con_hien": 94,
+   "link": "https://www.youtube.com/playlist?list=PLL4jrJNKkdys",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLZ6NZkqgYzLQ": {
+   "ten": "Toy Story 3",
+   "bi_xoa": 6,
+   "uoc_tinh": false,
+   "tong": 91,
+   "con_hien": 85,
+   "link": "https://www.youtube.com/playlist?list=PLZ6NZkqgYzLQ",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLbR6PzC2fTQE": {
+   "ten": "Los Tipos Malos 2 (2025)",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 95,
+   "con_hien": 95,
+   "link": "https://www.youtube.com/playlist?list=PLbR6PzC2fTQE",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLfcWoRCV5UHA": {
+   "ten": "Luca",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 91,
+   "con_hien": 91,
+   "link": "https://www.youtube.com/playlist?list=PLfcWoRCV5UHA",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLRpJlDZKihtM": {
+   "ten": "Los Croods 1",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 96,
+   "con_hien": 96,
+   "link": "https://www.youtube.com/playlist?list=PLRpJlDZKihtM",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLepZ5qy4z5LI": {
+   "ten": "Turbo",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 107,
+   "con_hien": 107,
+   "link": "https://www.youtube.com/playlist?list=PLepZ5qy4z5LI",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLb12huOPB4TI": {
+   "ten": "El Grinch",
+   "bi_xoa": 1,
+   "uoc_tinh": true,
+   "tong": 110,
+   "con_hien": 109,
+   "link": "https://www.youtube.com/playlist?list=PLb12huOPB4TI",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLL2qnfffIh80": {
+   "ten": "Zootopia 2",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 83,
+   "con_hien": 83,
+   "link": "https://www.youtube.com/playlist?list=PLL2qnfffIh80",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLA2M791a_ySI": {
+   "ten": "El origen de los Guardianes",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 92,
+   "con_hien": 92,
+   "link": "https://www.youtube.com/playlist?list=PLA2M791a_ySI",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLTtVkFL9F-hw": {
+   "ten": "WALL·E: Batallón de limpieza",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 115,
+   "con_hien": 115,
+   "link": "https://www.youtube.com/playlist?list=PLTtVkFL9F-hw",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLVeliNpvAIGc": {
+   "ten": "Elementos (2023)",
+   "bi_xoa": 1,
+   "uoc_tinh": false,
+   "tong": 84,
+   "con_hien": 83,
+   "link": "https://www.youtube.com/playlist?list=PLVeliNpvAIGc",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLSos3W3O4xNk": {
+   "ten": "Cars 3",
+   "bi_xoa": 1,
+   "uoc_tinh": false,
+   "tong": 84,
+   "con_hien": 83,
+   "link": "https://www.youtube.com/playlist?list=PLSos3W3O4xNk",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLPe-T0IY-YB8": {
+   "ten": "Mi Villano Favorito 3",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 65,
+   "con_hien": 65,
+   "link": "https://www.youtube.com/playlist?list=PLPe-T0IY-YB8",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLKQHM9jL3kks": {
+   "ten": "Ratatouille (2007)",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 103,
+   "con_hien": 103,
+   "link": "https://www.youtube.com/playlist?list=PLKQHM9jL3kks",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLIjeD-i-Cyrk": {
+   "ten": "Trolls 2016",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 99,
+   "con_hien": 99,
+   "link": "https://www.youtube.com/playlist?list=PLIjeD-i-Cyrk",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLbxrBOoeh_Nw": {
+   "ten": "Los Minions (2015)",
+   "bi_xoa": 1,
+   "uoc_tinh": false,
+   "tong": 73,
+   "con_hien": 72,
+   "link": "https://www.youtube.com/playlist?list=PLbxrBOoeh_Nw",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLfeTFuxkxd9c": {
+   "ten": "La Era De Hielo 4",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 120,
+   "con_hien": 120,
+   "link": "https://www.youtube.com/playlist?list=PLfeTFuxkxd9c",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLfF-dfC1tufw": {
+   "ten": "Madagascar 2: Escape de África (2008)",
+   "bi_xoa": 1,
+   "uoc_tinh": true,
+   "tong": 124,
+   "con_hien": 123,
+   "link": "https://www.youtube.com/playlist?list=PLfF-dfC1tufw",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLO4Db2mGK2RU": {
+   "ten": "Tinker Bell Y La Bestia de Nunca Jamás (2014)",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 60,
+   "con_hien": 60,
+   "link": "https://www.youtube.com/playlist?list=PLO4Db2mGK2RU",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLX_FEJLB493g": {
+   "ten": "Tinker Bell (2008)",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 82,
+   "con_hien": 82,
+   "link": "https://www.youtube.com/playlist?list=PLX_FEJLB493g",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLc_W3RYa0L-U": {
+   "ten": "Shrek 4 (2010)",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 95,
+   "con_hien": 95,
+   "link": "https://www.youtube.com/playlist?list=PLc_W3RYa0L-U",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLROMTZ_Nj9wI": {
+   "ten": "Shrek 3",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 103,
+   "con_hien": 103,
+   "link": "https://www.youtube.com/playlist?list=PLROMTZ_Nj9wI",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLV0VYYPmDIkE": {
+   "ten": "Ralph, el demoledor 2012",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 90,
+   "con_hien": 90,
+   "link": "https://www.youtube.com/playlist?list=PLV0VYYPmDIkE",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLBTviFYmm52M": {
+   "ten": "Olé, el viaje de Ferdinand",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 81,
+   "con_hien": 81,
+   "link": "https://www.youtube.com/playlist?list=PLBTviFYmm52M",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLKuFDDXlyN7c": {
+   "ten": "Mufasa: El rey león (2024)",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 77,
+   "con_hien": 77,
+   "link": "https://www.youtube.com/playlist?list=PLKuFDDXlyN7c",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLAuVDwqgCVvA": {
+   "ten": "Mulán 1 (1998)",
+   "bi_xoa": 3,
+   "uoc_tinh": true,
+   "tong": 117,
+   "con_hien": 114,
+   "link": "https://www.youtube.com/playlist?list=PLAuVDwqgCVvA",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLE9PP0Ip3jPw": {
+   "ten": "Mi villano favorito 4 (2024)",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 67,
+   "con_hien": 67,
+   "link": "https://www.youtube.com/playlist?list=PLE9PP0Ip3jPw",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLC7eNmo_Oxh8": {
+   "ten": "Mi Villano Favorito 2",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 72,
+   "con_hien": 72,
+   "link": "https://www.youtube.com/playlist?list=PLC7eNmo_Oxh8",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLVEAQf8KuluU": {
+   "ten": "Las Guerreras K-Pop (2025)",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 121,
+   "con_hien": 121,
+   "link": "https://www.youtube.com/playlist?list=PLVEAQf8KuluU",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLS7dE9-TuHLw": {
+   "ten": "La Cenicienta (1950)",
+   "bi_xoa": 1,
+   "uoc_tinh": true,
+   "tong": 102,
+   "con_hien": 101,
+   "link": "https://www.youtube.com/playlist?list=PLS7dE9-TuHLw",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLL5k27s_veIY": {
+   "ten": "La Bella y La Bestia (1991)",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 25,
+   "con_hien": 25,
+   "link": "https://www.youtube.com/playlist?list=PLL5k27s_veIY",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLYCTJxj1f1yk": {
+   "ten": "Kung Fu Panda 1",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 115,
+   "con_hien": 115,
+   "link": "https://www.youtube.com/playlist?list=PLYCTJxj1f1yk",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLaJRfIrf8s9g": {
+   "ten": "Intensa-Mente 1 (2015)",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 84,
+   "con_hien": 84,
+   "link": "https://www.youtube.com/playlist?list=PLaJRfIrf8s9g",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLMAC05_XXybw": {
+   "ten": "Enredados (2010)",
+   "bi_xoa": 1,
+   "uoc_tinh": false,
+   "tong": 91,
+   "con_hien": 90,
+   "link": "https://www.youtube.com/playlist?list=PLMAC05_XXybw",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLcwSNleoXBko": {
+   "ten": "Cómo entrenar a tu dragón 2 (2014)",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 69,
+   "con_hien": 69,
+   "link": "https://www.youtube.com/playlist?list=PLcwSNleoXBko",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLTiYG88caPRY": {
+   "ten": "Buscando a Nemo 2003",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 94,
+   "con_hien": 94,
+   "link": "https://www.youtube.com/playlist?list=PLTiYG88caPRY",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLMEtkZ60amSc": {
+   "ten": "Super Mario Bros. La película",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 84,
+   "con_hien": 84,
+   "link": "https://www.youtube.com/playlist?list=PLMEtkZ60amSc",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLDwEJ1K9fP9E": {
+   "ten": "El Rey León 1994",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 89,
+   "con_hien": 89,
+   "link": "https://www.youtube.com/playlist?list=PLDwEJ1K9fP9E",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLTVcPtYVZUw8": {
+   "ten": "Valiente (2012)",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 63,
+   "con_hien": 63,
+   "link": "https://www.youtube.com/playlist?list=PLTVcPtYVZUw8",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLDdLa70xpyVw": {
+   "ten": "Frozen",
+   "bi_xoa": 2,
+   "uoc_tinh": false,
+   "tong": 66,
+   "con_hien": 64,
+   "link": "https://www.youtube.com/playlist?list=PLDdLa70xpyVw",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLcFnjEGoejiY": {
+   "ten": "Madagascar 1 (2005)",
+   "bi_xoa": 1,
+   "uoc_tinh": false,
+   "tong": 97,
+   "con_hien": 96,
+   "link": "https://www.youtube.com/playlist?list=PLcFnjEGoejiY",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLZPEzZ-Xo-PM": {
+   "ten": "Shrek 2",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 100,
+   "con_hien": 100,
+   "link": "https://www.youtube.com/playlist?list=PLZPEzZ-Xo-PM",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLI1X1DN3M73o": {
+   "ten": "Turning Red (2022)",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 104,
+   "con_hien": 104,
+   "link": "https://www.youtube.com/playlist?list=PLI1X1DN3M73o",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLGSPGqqY4xrg": {
+   "ten": "Up: Una Aventura de Altura",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 102,
+   "con_hien": 102,
+   "link": "https://www.youtube.com/playlist?list=PLGSPGqqY4xrg",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLEvAGI5IiBzc": {
+   "ten": "Grandes héroes",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 100,
+   "con_hien": 100,
+   "link": "https://www.youtube.com/playlist?list=PLEvAGI5IiBzc",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLP6o1MFEvFAM": {
+   "ten": "Bichos: Una Aventura en Miniatura",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 80,
+   "con_hien": 80,
+   "link": "https://www.youtube.com/playlist?list=PLP6o1MFEvFAM",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLCz5dJzItgxg": {
+   "ten": "Patos (2023)",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 70,
+   "con_hien": 70,
+   "link": "https://www.youtube.com/playlist?list=PLCz5dJzItgxg",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLVyxeCFZXgDs": {
+   "ten": "Río",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 97,
+   "con_hien": 97,
+   "link": "https://www.youtube.com/playlist?list=PLVyxeCFZXgDs",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLamuEW0K0Eno": {
+   "ten": "La Era de Hielo 5: Choque de Mundos",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 92,
+   "con_hien": 92,
+   "link": "https://www.youtube.com/playlist?list=PLamuEW0K0Eno",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLAoPrRAFjBNM": {
+   "ten": "Los Pingüinos de Madagascar 2014",
+   "bi_xoa": 1,
+   "uoc_tinh": true,
+   "tong": 103,
+   "con_hien": 102,
+   "link": "https://www.youtube.com/playlist?list=PLAoPrRAFjBNM",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLVJ0_9FJ7rXo": {
+   "ten": "Coco",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 130,
+   "con_hien": 130,
+   "link": "https://www.youtube.com/playlist?list=PLVJ0_9FJ7rXo",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLGVyRwwuOOc8": {
+   "ten": "Kung Fu Panda 2",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 111,
+   "con_hien": 111,
+   "link": "https://www.youtube.com/playlist?list=PLGVyRwwuOOc8",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLZZXEQN9_Bew": {
+   "ten": "Un Jefe en Pañales 2: Negocios de Familia",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 135,
+   "con_hien": 135,
+   "link": "https://www.youtube.com/playlist?list=PLZZXEQN9_Bew",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLQigu87P6S9Y": {
+   "ten": "Los increíbles 2",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 115,
+   "con_hien": 115,
+   "link": "https://www.youtube.com/playlist?list=PLQigu87P6S9Y",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLQZs6Obuc1-M": {
+   "ten": "Hotel Transylvania 4",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 119,
+   "con_hien": 119,
+   "link": "https://www.youtube.com/playlist?list=PLQZs6Obuc1-M",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLITrhXL1Rmq4": {
+   "ten": "Kung Fu Panda 4",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 64,
+   "con_hien": 64,
+   "link": "https://www.youtube.com/playlist?list=PLITrhXL1Rmq4",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLb-ao6p8IJyA": {
+   "ten": "La princesa y el sapo",
+   "bi_xoa": 3,
+   "uoc_tinh": false,
+   "tong": 69,
+   "con_hien": 66,
+   "link": "https://www.youtube.com/playlist?list=PLb-ao6p8IJyA",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLc4hIoK81L58": {
+   "ten": "Tarzan 1999",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 105,
+   "con_hien": 105,
+   "link": "https://www.youtube.com/playlist?list=PLc4hIoK81L58",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLW-BIAvj2G5w": {
+   "ten": "Los increíbles",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 89,
+   "con_hien": 89,
+   "link": "https://www.youtube.com/playlist?list=PLW-BIAvj2G5w",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLTwuNrWAqGPs": {
+   "ten": "El Libro de la Selva (1967)",
+   "bi_xoa": 1,
+   "uoc_tinh": false,
+   "tong": 96,
+   "con_hien": 95,
+   "link": "https://www.youtube.com/playlist?list=PLTwuNrWAqGPs",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLYPQ3oD0s_IU": {
+   "ten": "Happy Feet: Rompiendo el hielo",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 96,
+   "con_hien": 96,
+   "link": "https://www.youtube.com/playlist?list=PLYPQ3oD0s_IU",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLLCI-WibFywE": {
+   "ten": "Buscando a Dory (2016)",
+   "bi_xoa": 3,
+   "uoc_tinh": false,
+   "tong": 64,
+   "con_hien": 61,
+   "link": "https://www.youtube.com/playlist?list=PLLCI-WibFywE",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLekGp83Fx-F8": {
+   "ten": "Madagascar 3: Los Fugitivos (2012)",
+   "bi_xoa": 1,
+   "uoc_tinh": false,
+   "tong": 80,
+   "con_hien": 79,
+   "link": "https://www.youtube.com/playlist?list=PLekGp83Fx-F8",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLTVt1xXIlAFY": {
+   "ten": "Los Croods 2",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 98,
+   "con_hien": 98,
+   "link": "https://www.youtube.com/playlist?list=PLTVt1xXIlAFY",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLFJsX8_PcbZo": {
+   "ten": "Mulan 2 (2004)",
+   "bi_xoa": 1,
+   "uoc_tinh": false,
+   "tong": 63,
+   "con_hien": 62,
+   "link": "https://www.youtube.com/playlist?list=PLFJsX8_PcbZo",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLYQIfC4DJ3h0": {
+   "ten": "Sing 1 (Canta 1)",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 61,
+   "con_hien": 61,
+   "link": "https://www.youtube.com/playlist?list=PLYQIfC4DJ3h0",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLQK-gEdyPrsk": {
+   "ten": "Sing 2 (Canta 2)",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 100,
+   "con_hien": 100,
+   "link": "https://www.youtube.com/playlist?list=PLQK-gEdyPrsk",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLOkrwGnhDZf4": {
+   "ten": "Tinker bell: Hadas y Piratas",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 63,
+   "con_hien": 63,
+   "link": "https://www.youtube.com/playlist?list=PLOkrwGnhDZf4",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLH2p5LIZZtPk": {
+   "ten": "La Sirenita Ariel",
+   "bi_xoa": 3,
+   "uoc_tinh": false,
+   "tong": 77,
+   "con_hien": 74,
+   "link": "https://www.youtube.com/playlist?list=PLH2p5LIZZtPk",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLGOs1tnvZG3o": {
+   "ten": "Spirit: El corcel indomable (2002)",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 84,
+   "con_hien": 84,
+   "link": "https://www.youtube.com/playlist?list=PLGOs1tnvZG3o",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLFseanwLiS-c": {
+   "ten": "Hércules (1997)",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 75,
+   "con_hien": 75,
+   "link": "https://www.youtube.com/playlist?list=PLFseanwLiS-c",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLLSyXZ0NvtLI": {
+   "ten": "Tinker Bell: Hadas al Rescate (2010)",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 77,
+   "con_hien": 77,
+   "link": "https://www.youtube.com/playlist?list=PLLSyXZ0NvtLI",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLArvR-oZlkEo": {
+   "ten": "Minions: Nace un villano (2022)",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 77,
+   "con_hien": 77,
+   "link": "https://www.youtube.com/playlist?list=PLArvR-oZlkEo",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLSzIHsv7WgrY": {
+   "ten": "Cómo Entrenar A Tu Dragón 3",
+   "bi_xoa": 1,
+   "uoc_tinh": false,
+   "tong": 89,
+   "con_hien": 88,
+   "link": "https://www.youtube.com/playlist?list=PLSzIHsv7WgrY",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLZHIqx5G2pbE": {
+   "ten": "Mi villano favorito 1 (2010)",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 84,
+   "con_hien": 84,
+   "link": "https://www.youtube.com/playlist?list=PLZHIqx5G2pbE",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLOEnTwu2gru4": {
+   "ten": "Río 2",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 81,
+   "con_hien": 81,
+   "link": "https://www.youtube.com/playlist?list=PLOEnTwu2gru4",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLf2VifmJ2nvA": {
+   "ten": "Cómo Entrenar A Tu Dragón 1 (2010)",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 67,
+   "con_hien": 67,
+   "link": "https://www.youtube.com/playlist?list=PLf2VifmJ2nvA",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLDkWIFpU_6Yc": {
+   "ten": "El Gato Con Botas: El último Deseo",
+   "bi_xoa": 1,
+   "uoc_tinh": false,
+   "tong": 86,
+   "con_hien": 85,
+   "link": "https://www.youtube.com/playlist?list=PLDkWIFpU_6Yc",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLPA5gT6TvNy8": {
+   "ten": "Cars 2 (2011)",
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 93,
+   "con_hien": 93,
+   "link": "https://www.youtube.com/playlist?list=PLPA5gT6TvNy8",
+   "thay_doi_luc": "2026-12-24 02:18"
+  },
+  "PLQJ07Mkgi0hk": {
+   "ten": "Cars 1",
+   "bi_xoa": 2,
+   "uoc_tinh": false,
+   "tong": 83,
+   "con_hien": 81,
+   "link": "https://www.youtube.com/playlist?list=PLQJ07Mkgi0hk",
+   "thay_doi_luc": "2026-12-24 02:18"
+  }
+ }
+}
