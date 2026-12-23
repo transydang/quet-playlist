@@ -1,15 +1,15 @@
-# Tu dong quet cac danh sach phat trong playlist.txt va bao ve Telegram.
-# Can 2 Secret trong repo (Settings > Secrets and variables > Actions):
-#   BOT_TOKEN : token bot lay o @BotFather
-#   CHAT_ID   : chat id Telegram cua ban (xem huong dan trong HUONG_DAN.md)
+# Tu dong quet cac danh sach phat trong playlist.txt, ghi ket qua ra ket_qua.json + ket_qua.md.
+# Claude tren may doc ket_qua.json de do bu video bi mat. Khong can token.
 name: Quet playlist
 
 on:
   schedule:
-    # Moi gio vao phut 17 (gio quoc te UTC). GitHub co the chay tre 5-30 phut.
-    # Repo CONG KHAI muon day hon thi doi thanh: "*/15 * * * *"
-    - cron: "17 * * * *"
+    # Moi 30 phut (GitHub co the chay tre 5-30 phut).
+    - cron: "*/30 * * * *"
   workflow_dispatch: {}   # nut "Run workflow" de chay tay
+
+permissions:
+  contents: write
 
 concurrency:
   group: quet-playlist
@@ -18,12 +18,8 @@ concurrency:
 jobs:
   quet:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     env:
-      BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
-      CHAT_ID: ${{ secrets.CHAT_ID }}
-      SESSION_GAP_MINUTES: "240"
-      SELF_PING_SECONDS: "0"
       TZ: Asia/Ho_Chi_Minh
       PYTHONIOENCODING: utf-8
     steps:
@@ -33,20 +29,18 @@ jobs:
         with:
           python-version: "3.12"
 
-      # Giu state.json giua cac lan chay (de biet cai gi THAY DOI so voi lan truoc)
-      - name: Lay trang thai lan truoc
-        uses: actions/cache/restore@v4
-        with:
-          path: state.json
-          key: state-${{ github.run_id }}
-          restore-keys: state-
+      - name: Quet 1 luot
+        run: python quet_github.py
 
-      - name: Quet 1 luot va bao Telegram
-        run: python bot.py --cron
-
-      - name: Luu trang thai
-        if: always()
-        uses: actions/cache/save@v4
-        with:
-          path: state.json
-          key: state-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Luu ket qua (chi khi co thay doi)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ket_qua.json ket_qua.md
+          if git diff --cached --quiet; then
+            echo "Khong co thay doi"
+          else
+            git commit -m "Cap nhat ket qua quet"
+            git pull --rebase
+            git push
+          fi
