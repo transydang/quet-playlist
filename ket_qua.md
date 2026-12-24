@@ -1,11 +1,16 @@
-# Kết quả quét (2026-12-24 11:14)
+# Kết quả quét (2026-12-24 18:49)
 
-28/100 danh sách phát đang có video bị xoá.
+33/100 danh sách phát đang có video bị xoá.
 
 | Danh sách phát | Bị xoá | Tổng | Đổi lúc |
 |---|---|---|---|
 | [Coraline Y La Puerta Secreta](https://www.youtube.com/playlist?list=PLVPT1BUAFg3Y) | 37 | 91 | 2026-12-24 02:18 |
-| [El Grinch](https://www.youtube.com/playlist?list=PLb12huOPB4TI) | 10 | 110 | 2026-12-24 11:13 |
+| [Super Mario Galaxy La Película (2026)](https://www.youtube.com/playlist?list=PLKgMX0zWXXF8) | 21 | 93 | 2026-12-24 18:48 |
+| [Toy Story 5](https://www.youtube.com/playlist?list=PLG7wfwDKSm_I) | 20 | 86 | 2026-12-24 18:48 |
+| [Intensamente 2 (2024)](https://www.youtube.com/playlist?list=PLTqRappfcb5M) | 16 | 55 | 2026-12-24 18:48 |
+| [Zootopia 1 (2016)](https://www.youtube.com/playlist?list=PLbZJz_O2DiPc) | 11 | 102 | 2026-12-24 18:48 |
+| [Hotel Transylvania 3](https://www.youtube.com/playlist?list=PLPk1_2MxWp7k) | 10 | 70 | 2026-12-24 18:48 |
+| [El Grinch](https://www.youtube.com/playlist?list=PLb12huOPB4TI) | 10 (ước tính) | 121 | 2026-12-24 18:48 |
 | [Toy Story 3](https://www.youtube.com/playlist?list=PLZ6NZkqgYzLQ) | 6 | 91 | 2026-12-24 02:18 |
 | [Toy Story 1](https://www.youtube.com/playlist?list=PLDEBQDq2sKn4) | 5 | 75 | 2026-12-24 02:18 |
 | [Toy Story 2 (1999)](https://www.youtube.com/playlist?list=PLT8w1Y5MYk68) | 4 | 94 | 2026-12-24 02:18 |
@@ -17,8 +22,8 @@
 | [Frozen](https://www.youtube.com/playlist?list=PLDdLa70xpyVw) | 2 | 66 | 2026-12-24 02:18 |
 | [Cars 1](https://www.youtube.com/playlist?list=PLQJ07Mkgi0hk) | 2 | 83 | 2026-12-24 02:18 |
 | [Un Jefe en Pañales 1](https://www.youtube.com/playlist?list=PLdv4r-wM95Zc) | 1 | 70 | 2026-12-24 02:18 |
-| [Super Mario Galaxy La Película (2026)](https://www.youtube.com/playlist?list=PLKgMX0zWXXF8) | 1 | 93 | 2026-12-24 02:18 |
 | [Minions & Monstruos](https://www.youtube.com/playlist?list=PLUnpO3cV06UI) | 1 | 86 | 2026-12-24 02:18 |
+| [Hotel Transylvania 1 (2012)](https://www.youtube.com/playlist?list=PLAlEbfdr-sT4) | 1 (ước tính) | 108 | 2026-12-24 18:48 |
 | [Elementos (2023)](https://www.youtube.com/playlist?list=PLVeliNpvAIGc) | 1 | 84 | 2026-12-24 02:18 |
 | [Cars 3](https://www.youtube.com/playlist?list=PLSos3W3O4xNk) | 1 | 84 | 2026-12-24 02:18 |
 | [Los Minions (2015)](https://www.youtube.com/playlist?list=PLbxrBOoeh_Nw) | 1 | 73 | 2026-12-24 02:18 |

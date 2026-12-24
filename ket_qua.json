@@ -1,16 +1,16 @@
 {
  "phien_ban": 1,
- "cap_nhat_luc": "2026-12-24 11:14",
+ "cap_nhat_luc": "2026-12-24 18:49",
  "so_playlist": 100,
  "playlists": {
   "PLTqRappfcb5M": {
    "ten": "Intensamente 2 (2024)",
-   "bi_xoa": 0,
+   "bi_xoa": 16,
    "uoc_tinh": false,
-   "tong": 74,
-   "con_hien": 74,
+   "tong": 55,
+   "con_hien": 39,
    "link": "https://www.youtube.com/playlist?list=PLTqRappfcb5M",
-   "thay_doi_luc": "2026-12-24 02:18"
+   "thay_doi_luc": "2026-12-24 18:48"
   },
   "PLBeRRoAUKjGo": {
    "ten": "El rey leon 2019",
@@ -23,12 +23,12 @@
   },
   "PLG7wfwDKSm_I": {
    "ten": "Toy Story 5",
-   "bi_xoa": 0,
+   "bi_xoa": 20,
    "uoc_tinh": false,
-   "tong": 106,
-   "con_hien": 106,
+   "tong": 86,
+   "con_hien": 66,
    "link": "https://www.youtube.com/playlist?list=PLG7wfwDKSm_I",
-   "thay_doi_luc": "2026-12-24 02:18"
+   "thay_doi_luc": "2026-12-24 18:48"
   },
   "PLdv4r-wM95Zc": {
    "ten": "Un Jefe en Pañales 1",
@@ -41,21 +41,21 @@
   },
   "PLbZJz_O2DiPc": {
    "ten": "Zootopia 1 (2016)",
-   "bi_xoa": 0,
+   "bi_xoa": 11,
    "uoc_tinh": false,
-   "tong": 91,
+   "tong": 102,
    "con_hien": 91,
    "link": "https://www.youtube.com/playlist?list=PLbZJz_O2DiPc",
-   "thay_doi_luc": "2026-12-24 02:18"
+   "thay_doi_luc": "2026-12-24 18:48"
   },
   "PLFc00-Zl3aBA": {
    "ten": "Encanto (2021)",
    "bi_xoa": 0,
    "uoc_tinh": false,
-   "tong": 89,
-   "con_hien": 89,
+   "tong": 59,
+   "con_hien": 59,
    "link": "https://www.youtube.com/playlist?list=PLFc00-Zl3aBA",
-   "thay_doi_luc": "2026-12-24 02:18"
+   "thay_doi_luc": "2026-12-24 18:48"
   },
   "PLDEBQDq2sKn4": {
    "ten": "Toy Story 1",
@@ -68,12 +68,12 @@
   },
   "PLKgMX0zWXXF8": {
    "ten": "Super Mario Galaxy La Película (2026)",
-   "bi_xoa": 1,
+   "bi_xoa": 21,
    "uoc_tinh": false,
    "tong": 93,
-   "con_hien": 92,
+   "con_hien": 72,
    "link": "https://www.youtube.com/playlist?list=PLKgMX0zWXXF8",
-   "thay_doi_luc": "2026-12-24 02:18"
+   "thay_doi_luc": "2026-12-24 18:48"
   },
   "PLJrPvEGE8Nsc": {
    "ten": "Moana 2 (2024)",
@@ -113,21 +113,21 @@
   },
   "PLPk1_2MxWp7k": {
    "ten": "Hotel Transylvania 3",
-   "bi_xoa": 0,
+   "bi_xoa": 10,
    "uoc_tinh": false,
-   "tong": 80,
-   "con_hien": 80,
+   "tong": 70,
+   "con_hien": 60,
    "link": "https://www.youtube.com/playlist?list=PLPk1_2MxWp7k",
-   "thay_doi_luc": "2026-12-24 02:18"
+   "thay_doi_luc": "2026-12-24 18:48"
   },
   "PLAlEbfdr-sT4": {
    "ten": "Hotel Transylvania 1 (2012)",
-   "bi_xoa": 0,
-   "uoc_tinh": false,
-   "tong": 117,
-   "con_hien": 117,
+   "bi_xoa": 1,
+   "uoc_tinh": true,
+   "tong": 108,
+   "con_hien": 107,
    "link": "https://www.youtube.com/playlist?list=PLAlEbfdr-sT4",
-   "thay_doi_luc": "2026-12-24 02:18"
+   "thay_doi_luc": "2026-12-24 18:48"
   },
   "PLGH8TX1pKqB0": {
    "ten": "Megamente (2010)",
@@ -240,11 +240,11 @@
   "PLb12huOPB4TI": {
    "ten": "El Grinch",
    "bi_xoa": 10,
-   "uoc_tinh": false,
-   "tong": 110,
-   "con_hien": 100,
+   "uoc_tinh": true,
+   "tong": 121,
+   "con_hien": 111,
    "link": "https://www.youtube.com/playlist?list=PLb12huOPB4TI",
-   "thay_doi_luc": "2026-12-24 11:13"
+   "thay_doi_luc": "2026-12-24 18:48"
   },
   "PLL2qnfffIh80": {
    "ten": "Zootopia 2",
