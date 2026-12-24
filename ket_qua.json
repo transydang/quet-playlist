@@ -1,16 +1,16 @@
 {
  "phien_ban": 1,
- "cap_nhat_luc": "2026-12-24 18:49",
+ "cap_nhat_luc": "2026-12-25 01:06",
  "so_playlist": 100,
  "playlists": {
   "PLTqRappfcb5M": {
    "ten": "Intensamente 2 (2024)",
-   "bi_xoa": 16,
+   "bi_xoa": 3,
    "uoc_tinh": false,
-   "tong": 55,
-   "con_hien": 39,
+   "tong": 24,
+   "con_hien": 24,
    "link": "https://www.youtube.com/playlist?list=PLTqRappfcb5M",
-   "thay_doi_luc": "2026-12-24 18:48"
+   "thay_doi_luc": "2026-12-25 01:05"
   },
   "PLBeRRoAUKjGo": {
    "ten": "El rey leon 2019",
@@ -23,12 +23,12 @@
   },
   "PLG7wfwDKSm_I": {
    "ten": "Toy Story 5",
-   "bi_xoa": 20,
+   "bi_xoa": 10,
    "uoc_tinh": false,
-   "tong": 86,
-   "con_hien": 66,
+   "tong": 46,
+   "con_hien": 36,
    "link": "https://www.youtube.com/playlist?list=PLG7wfwDKSm_I",
-   "thay_doi_luc": "2026-12-24 18:48"
+   "thay_doi_luc": "2026-12-25 01:05"
   },
   "PLdv4r-wM95Zc": {
    "ten": "Un Jefe en Pañales 1",
@@ -41,21 +41,21 @@
   },
   "PLbZJz_O2DiPc": {
    "ten": "Zootopia 1 (2016)",
-   "bi_xoa": 11,
+   "bi_xoa": 21,
    "uoc_tinh": false,
    "tong": 102,
-   "con_hien": 91,
+   "con_hien": 81,
    "link": "https://www.youtube.com/playlist?list=PLbZJz_O2DiPc",
-   "thay_doi_luc": "2026-12-24 18:48"
+   "thay_doi_luc": "2026-12-25 01:05"
   },
   "PLFc00-Zl3aBA": {
    "ten": "Encanto (2021)",
    "bi_xoa": 0,
    "uoc_tinh": false,
-   "tong": 59,
-   "con_hien": 59,
+   "tong": 39,
+   "con_hien": 39,
    "link": "https://www.youtube.com/playlist?list=PLFc00-Zl3aBA",
-   "thay_doi_luc": "2026-12-24 18:48"
+   "thay_doi_luc": "2026-12-25 01:06"
   },
   "PLDEBQDq2sKn4": {
    "ten": "Toy Story 1",
@@ -68,12 +68,12 @@
   },
   "PLKgMX0zWXXF8": {
    "ten": "Super Mario Galaxy La Película (2026)",
-   "bi_xoa": 21,
+   "bi_xoa": 12,
    "uoc_tinh": false,
    "tong": 93,
-   "con_hien": 72,
+   "con_hien": 81,
    "link": "https://www.youtube.com/playlist?list=PLKgMX0zWXXF8",
-   "thay_doi_luc": "2026-12-24 18:48"
+   "thay_doi_luc": "2026-12-25 01:06"
   },
   "PLJrPvEGE8Nsc": {
    "ten": "Moana 2 (2024)",
@@ -115,10 +115,10 @@
    "ten": "Hotel Transylvania 3",
    "bi_xoa": 10,
    "uoc_tinh": false,
-   "tong": 70,
-   "con_hien": 60,
+   "tong": 40,
+   "con_hien": 30,
    "link": "https://www.youtube.com/playlist?list=PLPk1_2MxWp7k",
-   "thay_doi_luc": "2026-12-24 18:48"
+   "thay_doi_luc": "2026-12-25 01:06"
   },
   "PLAlEbfdr-sT4": {
    "ten": "Hotel Transylvania 1 (2012)",

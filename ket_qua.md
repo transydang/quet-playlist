@@ -1,19 +1,19 @@
-# Kết quả quét (2026-12-24 18:49)
+# Kết quả quét (2026-12-25 01:06)
 
 33/100 danh sách phát đang có video bị xoá.
 
 | Danh sách phát | Bị xoá | Tổng | Đổi lúc |
 |---|---|---|---|
 | [Coraline Y La Puerta Secreta](https://www.youtube.com/playlist?list=PLVPT1BUAFg3Y) | 37 | 91 | 2026-12-24 02:18 |
-| [Super Mario Galaxy La Película (2026)](https://www.youtube.com/playlist?list=PLKgMX0zWXXF8) | 21 | 93 | 2026-12-24 18:48 |
-| [Toy Story 5](https://www.youtube.com/playlist?list=PLG7wfwDKSm_I) | 20 | 86 | 2026-12-24 18:48 |
-| [Intensamente 2 (2024)](https://www.youtube.com/playlist?list=PLTqRappfcb5M) | 16 | 55 | 2026-12-24 18:48 |
-| [Zootopia 1 (2016)](https://www.youtube.com/playlist?list=PLbZJz_O2DiPc) | 11 | 102 | 2026-12-24 18:48 |
-| [Hotel Transylvania 3](https://www.youtube.com/playlist?list=PLPk1_2MxWp7k) | 10 | 70 | 2026-12-24 18:48 |
+| [Zootopia 1 (2016)](https://www.youtube.com/playlist?list=PLbZJz_O2DiPc) | 21 | 102 | 2026-12-25 01:05 |
+| [Super Mario Galaxy La Película (2026)](https://www.youtube.com/playlist?list=PLKgMX0zWXXF8) | 12 | 93 | 2026-12-25 01:06 |
+| [Toy Story 5](https://www.youtube.com/playlist?list=PLG7wfwDKSm_I) | 10 | 46 | 2026-12-25 01:05 |
+| [Hotel Transylvania 3](https://www.youtube.com/playlist?list=PLPk1_2MxWp7k) | 10 | 40 | 2026-12-25 01:06 |
 | [El Grinch](https://www.youtube.com/playlist?list=PLb12huOPB4TI) | 10 (ước tính) | 121 | 2026-12-24 18:48 |
 | [Toy Story 3](https://www.youtube.com/playlist?list=PLZ6NZkqgYzLQ) | 6 | 91 | 2026-12-24 02:18 |
 | [Toy Story 1](https://www.youtube.com/playlist?list=PLDEBQDq2sKn4) | 5 | 75 | 2026-12-24 02:18 |
 | [Toy Story 2 (1999)](https://www.youtube.com/playlist?list=PLT8w1Y5MYk68) | 4 | 94 | 2026-12-24 02:18 |
+| [Intensamente 2 (2024)](https://www.youtube.com/playlist?list=PLTqRappfcb5M) | 3 | 24 | 2026-12-25 01:05 |
 | [Mulán 1 (1998)](https://www.youtube.com/playlist?list=PLAuVDwqgCVvA) | 3 (ước tính) | 117 | 2026-12-24 02:18 |
 | [La princesa y el sapo](https://www.youtube.com/playlist?list=PLb-ao6p8IJyA) | 3 | 69 | 2026-12-24 02:18 |
 | [Buscando a Dory (2016)](https://www.youtube.com/playlist?list=PLLCI-WibFywE) | 3 | 64 | 2026-12-24 02:18 |
