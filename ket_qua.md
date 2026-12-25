@@ -1,9 +1,10 @@
-# Kết quả quét (2026-12-25 10:16)
+# Kết quả quét (2026-12-25 17:55)
 
 33/100 danh sách phát đang có video bị xoá.
 
 | Danh sách phát | Bị xoá | Tổng | Đổi lúc |
 |---|---|---|---|
+| [GOAT: La cabra que cambió el juego (2026)](https://www.youtube.com/playlist?list=PLL4jrJNKkdys) | 40 | 94 | 2026-12-25 17:54 |
 | [Coraline Y La Puerta Secreta](https://www.youtube.com/playlist?list=PLVPT1BUAFg3Y) | 37 | 91 | 2026-12-24 02:18 |
 | [Zootopia 1 (2016)](https://www.youtube.com/playlist?list=PLbZJz_O2DiPc) | 21 | 102 | 2026-12-25 01:05 |
 | [Super Mario Galaxy La Película (2026)](https://www.youtube.com/playlist?list=PLKgMX0zWXXF8) | 12 | 93 | 2026-12-25 01:06 |
@@ -17,7 +18,6 @@
 | [La princesa y el sapo](https://www.youtube.com/playlist?list=PLb-ao6p8IJyA) | 3 | 69 | 2026-12-24 02:18 |
 | [Buscando a Dory (2016)](https://www.youtube.com/playlist?list=PLLCI-WibFywE) | 3 | 64 | 2026-12-24 02:18 |
 | [La Sirenita Ariel](https://www.youtube.com/playlist?list=PLH2p5LIZZtPk) | 3 | 77 | 2026-12-24 02:18 |
-| [Intensamente 2 (2024)](https://www.youtube.com/playlist?list=PLTqRappfcb5M) | 2 | 24 | 2026-12-25 10:15 |
 | [Toy Story 4](https://www.youtube.com/playlist?list=PLOn8fJdD0bPI) | 2 | 32 | 2026-12-24 02:18 |
 | [Frozen](https://www.youtube.com/playlist?list=PLDdLa70xpyVw) | 2 | 66 | 2026-12-24 02:18 |
 | [Cars 1](https://www.youtube.com/playlist?list=PLQJ07Mkgi0hk) | 2 | 83 | 2026-12-24 02:18 |

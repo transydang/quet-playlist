@@ -1,16 +1,16 @@
 {
  "phien_ban": 1,
- "cap_nhat_luc": "2026-12-25 10:16",
+ "cap_nhat_luc": "2026-12-25 17:55",
  "so_playlist": 100,
  "playlists": {
   "PLTqRappfcb5M": {
    "ten": "Intensamente 2 (2024)",
-   "bi_xoa": 2,
+   "bi_xoa": 0,
    "uoc_tinh": false,
    "tong": 24,
    "con_hien": 24,
    "link": "https://www.youtube.com/playlist?list=PLTqRappfcb5M",
-   "thay_doi_luc": "2026-12-25 10:15"
+   "thay_doi_luc": "2026-12-25 17:54"
   },
   "PLBeRRoAUKjGo": {
    "ten": "El rey leon 2019",
@@ -185,12 +185,12 @@
   },
   "PLL4jrJNKkdys": {
    "ten": "GOAT: La cabra que cambió el juego (2026)",
-   "bi_xoa": 0,
+   "bi_xoa": 40,
    "uoc_tinh": false,
    "tong": 94,
-   "con_hien": 94,
+   "con_hien": 54,
    "link": "https://www.youtube.com/playlist?list=PLL4jrJNKkdys",
-   "thay_doi_luc": "2026-12-24 02:18"
+   "thay_doi_luc": "2026-12-25 17:54"
   },
   "PLZ6NZkqgYzLQ": {
    "ten": "Toy Story 3",
