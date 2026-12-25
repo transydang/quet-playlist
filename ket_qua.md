@@ -1,16 +1,12 @@
-# Kết quả quét (2026-12-25 17:55)
+# Kết quả quét (2026-12-26 00:28)
 
-33/100 danh sách phát đang có video bị xoá.
+30/100 danh sách phát đang có video bị xoá.
 
 | Danh sách phát | Bị xoá | Tổng | Đổi lúc |
 |---|---|---|---|
-| [GOAT: La cabra que cambió el juego (2026)](https://www.youtube.com/playlist?list=PLL4jrJNKkdys) | 40 | 94 | 2026-12-25 17:54 |
+| [Toy Story 5](https://www.youtube.com/playlist?list=PLG7wfwDKSm_I) | 67 | 103 | 2026-12-26 00:27 |
 | [Coraline Y La Puerta Secreta](https://www.youtube.com/playlist?list=PLVPT1BUAFg3Y) | 37 | 91 | 2026-12-24 02:18 |
-| [Zootopia 1 (2016)](https://www.youtube.com/playlist?list=PLbZJz_O2DiPc) | 21 | 102 | 2026-12-25 01:05 |
-| [Super Mario Galaxy La Película (2026)](https://www.youtube.com/playlist?list=PLKgMX0zWXXF8) | 12 | 93 | 2026-12-25 01:06 |
 | [El Grinch](https://www.youtube.com/playlist?list=PLb12huOPB4TI) | 11 (ước tính) | 121 | 2026-12-25 06:09 |
-| [Toy Story 5](https://www.youtube.com/playlist?list=PLG7wfwDKSm_I) | 10 | 46 | 2026-12-25 01:05 |
-| [Hotel Transylvania 3](https://www.youtube.com/playlist?list=PLPk1_2MxWp7k) | 10 | 40 | 2026-12-25 01:06 |
 | [Toy Story 3](https://www.youtube.com/playlist?list=PLZ6NZkqgYzLQ) | 6 | 91 | 2026-12-24 02:18 |
 | [Toy Story 1](https://www.youtube.com/playlist?list=PLDEBQDq2sKn4) | 5 | 75 | 2026-12-24 02:18 |
 | [Toy Story 2 (1999)](https://www.youtube.com/playlist?list=PLT8w1Y5MYk68) | 4 | 94 | 2026-12-24 02:18 |
@@ -22,6 +18,7 @@
 | [Frozen](https://www.youtube.com/playlist?list=PLDdLa70xpyVw) | 2 | 66 | 2026-12-24 02:18 |
 | [Cars 1](https://www.youtube.com/playlist?list=PLQJ07Mkgi0hk) | 2 | 83 | 2026-12-24 02:18 |
 | [Un Jefe en Pañales 1](https://www.youtube.com/playlist?list=PLdv4r-wM95Zc) | 1 | 70 | 2026-12-24 02:18 |
+| [Super Mario Galaxy La Película (2026)](https://www.youtube.com/playlist?list=PLKgMX0zWXXF8) | 1 | 93 | 2026-12-26 00:27 |
 | [Minions & Monstruos](https://www.youtube.com/playlist?list=PLUnpO3cV06UI) | 1 | 86 | 2026-12-24 02:18 |
 | [Hotel Transylvania 1 (2012)](https://www.youtube.com/playlist?list=PLAlEbfdr-sT4) | 1 (ước tính) | 108 | 2026-12-24 18:48 |
 | [Elementos (2023)](https://www.youtube.com/playlist?list=PLVeliNpvAIGc) | 1 | 84 | 2026-12-24 02:18 |
