@@ -1,11 +1,12 @@
-# Kết quả quét (2026-12-26 05:03)
+# Kết quả quét (2026-12-26 09:29)
 
-30/100 danh sách phát đang có video bị xoá.
+31/100 danh sách phát đang có video bị xoá.
 
 | Danh sách phát | Bị xoá | Tổng | Đổi lúc |
 |---|---|---|---|
 | [Toy Story 5](https://www.youtube.com/playlist?list=PLG7wfwDKSm_I) | 67 | 103 | 2026-12-26 00:27 |
 | [Coraline Y La Puerta Secreta](https://www.youtube.com/playlist?list=PLVPT1BUAFg3Y) | 37 | 91 | 2026-12-24 02:18 |
+| [La Novia Cadáver](https://www.youtube.com/playlist?list=PLBMEqAxpQLFk) | 31 | 127 | 2026-12-26 09:29 |
 | [El Grinch](https://www.youtube.com/playlist?list=PLb12huOPB4TI) | 11 (ước tính) | 121 | 2026-12-25 06:09 |
 | [Toy Story 3](https://www.youtube.com/playlist?list=PLZ6NZkqgYzLQ) | 6 | 91 | 2026-12-24 02:18 |
 | [Toy Story 1](https://www.youtube.com/playlist?list=PLDEBQDq2sKn4) | 5 | 75 | 2026-12-24 02:18 |
