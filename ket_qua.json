@@ -1,6 +1,6 @@
 {
  "phien_ban": 1,
- "cap_nhat_luc": "2026-12-26 09:29",
+ "cap_nhat_luc": "2026-12-26 15:56",
  "so_playlist": 100,
  "playlists": {
   "PLTqRappfcb5M": {
@@ -23,12 +23,12 @@
   },
   "PLG7wfwDKSm_I": {
    "ten": "Toy Story 5",
-   "bi_xoa": 67,
+   "bi_xoa": 0,
    "uoc_tinh": false,
-   "tong": 103,
-   "con_hien": 36,
+   "tong": 106,
+   "con_hien": 106,
    "link": "https://www.youtube.com/playlist?list=PLG7wfwDKSm_I",
-   "thay_doi_luc": "2026-12-26 00:27"
+   "thay_doi_luc": "2026-12-26 15:55"
   },
   "PLdv4r-wM95Zc": {
    "ten": "Un Jefe en Pañales 1",
@@ -50,12 +50,12 @@
   },
   "PLFc00-Zl3aBA": {
    "ten": "Encanto (2021)",
-   "bi_xoa": 0,
+   "bi_xoa": 8,
    "uoc_tinh": false,
    "tong": 89,
-   "con_hien": 89,
+   "con_hien": 81,
    "link": "https://www.youtube.com/playlist?list=PLFc00-Zl3aBA",
-   "thay_doi_luc": "2026-12-26 05:03"
+   "thay_doi_luc": "2026-12-26 15:55"
   },
   "PLDEBQDq2sKn4": {
    "ten": "Toy Story 1",
@@ -176,12 +176,12 @@
   },
   "PLBMEqAxpQLFk": {
    "ten": "La Novia Cadáver",
-   "bi_xoa": 31,
+   "bi_xoa": 0,
    "uoc_tinh": false,
-   "tong": 127,
+   "tong": 96,
    "con_hien": 96,
    "link": "https://www.youtube.com/playlist?list=PLBMEqAxpQLFk",
-   "thay_doi_luc": "2026-12-26 09:29"
+   "thay_doi_luc": "2026-12-26 15:55"
   },
   "PLL4jrJNKkdys": {
    "ten": "GOAT: La cabra que cambió el juego (2026)",
