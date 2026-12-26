@@ -1,4 +1,4 @@
-# Kết quả quét (2026-12-26 15:56)
+# Kết quả quét (2026-12-27 02:32)
 
 30/100 danh sách phát đang có video bị xoá.
 
@@ -6,7 +6,7 @@
 |---|---|---|---|
 | [Coraline Y La Puerta Secreta](https://www.youtube.com/playlist?list=PLVPT1BUAFg3Y) | 37 | 91 | 2026-12-24 02:18 |
 | [El Grinch](https://www.youtube.com/playlist?list=PLb12huOPB4TI) | 11 (ước tính) | 121 | 2026-12-25 06:09 |
-| [Encanto (2021)](https://www.youtube.com/playlist?list=PLFc00-Zl3aBA) | 8 | 89 | 2026-12-26 15:55 |
+| [Encanto (2021)](https://www.youtube.com/playlist?list=PLFc00-Zl3aBA) | 9 | 89 | 2026-12-27 02:32 |
 | [Toy Story 3](https://www.youtube.com/playlist?list=PLZ6NZkqgYzLQ) | 6 | 91 | 2026-12-24 02:18 |
 | [Toy Story 1](https://www.youtube.com/playlist?list=PLDEBQDq2sKn4) | 5 | 75 | 2026-12-24 02:18 |
 | [Toy Story 2 (1999)](https://www.youtube.com/playlist?list=PLT8w1Y5MYk68) | 4 | 94 | 2026-12-24 02:18 |
