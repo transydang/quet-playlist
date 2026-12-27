@@ -1,6 +1,6 @@
 {
  "phien_ban": 1,
- "cap_nhat_luc": "2026-12-27 06:15",
+ "cap_nhat_luc": "2026-12-27 16:41",
  "so_playlist": 100,
  "playlists": {
   "PLTqRappfcb5M": {
@@ -50,12 +50,12 @@
   },
   "PLFc00-Zl3aBA": {
    "ten": "Encanto (2021)",
-   "bi_xoa": 16,
+   "bi_xoa": 0,
    "uoc_tinh": false,
-   "tong": 89,
-   "con_hien": 73,
+   "tong": 88,
+   "con_hien": 88,
    "link": "https://www.youtube.com/playlist?list=PLFc00-Zl3aBA",
-   "thay_doi_luc": "2026-12-27 06:14"
+   "thay_doi_luc": "2026-12-27 16:40"
   },
   "PLDEBQDq2sKn4": {
    "ten": "Toy Story 1",
@@ -178,10 +178,10 @@
    "ten": "La Novia Cadáver",
    "bi_xoa": 0,
    "uoc_tinh": false,
-   "tong": 96,
-   "con_hien": 96,
+   "tong": 127,
+   "con_hien": 127,
    "link": "https://www.youtube.com/playlist?list=PLBMEqAxpQLFk",
-   "thay_doi_luc": "2026-12-26 15:55"
+   "thay_doi_luc": "2026-12-27 16:40"
   },
   "PLL4jrJNKkdys": {
    "ten": "GOAT: La cabra que cambió el juego (2026)",
