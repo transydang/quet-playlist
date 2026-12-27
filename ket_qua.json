@@ -1,6 +1,6 @@
 {
  "phien_ban": 1,
- "cap_nhat_luc": "2026-12-27 16:41",
+ "cap_nhat_luc": "2026-12-27 23:46",
  "so_playlist": 100,
  "playlists": {
   "PLTqRappfcb5M": {
@@ -122,12 +122,12 @@
   },
   "PLAlEbfdr-sT4": {
    "ten": "Hotel Transylvania 1 (2012)",
-   "bi_xoa": 1,
-   "uoc_tinh": true,
+   "bi_xoa": 41,
+   "uoc_tinh": false,
    "tong": 108,
-   "con_hien": 107,
+   "con_hien": 67,
    "link": "https://www.youtube.com/playlist?list=PLAlEbfdr-sT4",
-   "thay_doi_luc": "2026-12-24 18:48"
+   "thay_doi_luc": "2026-12-27 23:45"
   },
   "PLGH8TX1pKqB0": {
    "ten": "Megamente (2010)",
@@ -185,12 +185,12 @@
   },
   "PLL4jrJNKkdys": {
    "ten": "GOAT: La cabra que cambió el juego (2026)",
-   "bi_xoa": 0,
+   "bi_xoa": 40,
    "uoc_tinh": false,
    "tong": 94,
-   "con_hien": 94,
+   "con_hien": 54,
    "link": "https://www.youtube.com/playlist?list=PLL4jrJNKkdys",
-   "thay_doi_luc": "2026-12-26 00:28"
+   "thay_doi_luc": "2026-12-27 23:45"
   },
   "PLZ6NZkqgYzLQ": {
    "ten": "Toy Story 3",

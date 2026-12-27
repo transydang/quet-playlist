@@ -1,9 +1,11 @@
-# Kết quả quét (2026-12-27 16:41)
+# Kết quả quét (2026-12-27 23:46)
 
-29/100 danh sách phát đang có video bị xoá.
+30/100 danh sách phát đang có video bị xoá.
 
 | Danh sách phát | Bị xoá | Tổng | Đổi lúc |
 |---|---|---|---|
+| [Hotel Transylvania 1 (2012)](https://www.youtube.com/playlist?list=PLAlEbfdr-sT4) | 41 | 108 | 2026-12-27 23:45 |
+| [GOAT: La cabra que cambió el juego (2026)](https://www.youtube.com/playlist?list=PLL4jrJNKkdys) | 40 | 94 | 2026-12-27 23:45 |
 | [Coraline Y La Puerta Secreta](https://www.youtube.com/playlist?list=PLVPT1BUAFg3Y) | 37 | 91 | 2026-12-24 02:18 |
 | [El Grinch](https://www.youtube.com/playlist?list=PLb12huOPB4TI) | 11 (ước tính) | 121 | 2026-12-25 06:09 |
 | [Toy Story 3](https://www.youtube.com/playlist?list=PLZ6NZkqgYzLQ) | 6 | 91 | 2026-12-24 02:18 |
@@ -19,7 +21,6 @@
 | [Un Jefe en Pañales 1](https://www.youtube.com/playlist?list=PLdv4r-wM95Zc) | 1 | 70 | 2026-12-24 02:18 |
 | [Super Mario Galaxy La Película (2026)](https://www.youtube.com/playlist?list=PLKgMX0zWXXF8) | 1 | 93 | 2026-12-26 00:27 |
 | [Minions & Monstruos](https://www.youtube.com/playlist?list=PLUnpO3cV06UI) | 1 | 86 | 2026-12-24 02:18 |
-| [Hotel Transylvania 1 (2012)](https://www.youtube.com/playlist?list=PLAlEbfdr-sT4) | 1 (ước tính) | 108 | 2026-12-24 18:48 |
 | [Elementos (2023)](https://www.youtube.com/playlist?list=PLVeliNpvAIGc) | 1 | 84 | 2026-12-24 02:18 |
 | [Cars 3](https://www.youtube.com/playlist?list=PLSos3W3O4xNk) | 1 | 84 | 2026-12-24 02:18 |
 | [Los Minions (2015)](https://www.youtube.com/playlist?list=PLbxrBOoeh_Nw) | 1 | 73 | 2026-12-24 02:18 |
