@@ -1,15 +1,17 @@
-# Kết quả quét (2026-12-27 23:46)
+# Kết quả quét (2026-12-29 02:38)
 
-30/100 danh sách phát đang có video bị xoá.
+32/100 danh sách phát đang có video bị xoá.
 
 | Danh sách phát | Bị xoá | Tổng | Đổi lúc |
 |---|---|---|---|
-| [Hotel Transylvania 1 (2012)](https://www.youtube.com/playlist?list=PLAlEbfdr-sT4) | 41 | 108 | 2026-12-27 23:45 |
-| [GOAT: La cabra que cambió el juego (2026)](https://www.youtube.com/playlist?list=PLL4jrJNKkdys) | 40 | 94 | 2026-12-27 23:45 |
+| [Toy Story 5](https://www.youtube.com/playlist?list=PLG7wfwDKSm_I) | 70 | 106 | 2026-12-29 02:37 |
+| [Intensamente 2 (2024)](https://www.youtube.com/playlist?list=PLTqRappfcb5M) | 50 | 74 | 2026-12-29 02:37 |
+| [Encanto (2021)](https://www.youtube.com/playlist?list=PLFc00-Zl3aBA) | 38 | 88 | 2026-12-29 02:37 |
 | [Coraline Y La Puerta Secreta](https://www.youtube.com/playlist?list=PLVPT1BUAFg3Y) | 37 | 91 | 2026-12-24 02:18 |
+| [Toy Story 1](https://www.youtube.com/playlist?list=PLDEBQDq2sKn4) | 35 | 75 | 2026-12-29 02:37 |
+| [Zootopia 1 (2016)](https://www.youtube.com/playlist?list=PLbZJz_O2DiPc) | 32 | 81 | 2026-12-29 02:37 |
 | [El Grinch](https://www.youtube.com/playlist?list=PLb12huOPB4TI) | 11 (ước tính) | 121 | 2026-12-25 06:09 |
 | [Toy Story 3](https://www.youtube.com/playlist?list=PLZ6NZkqgYzLQ) | 6 | 91 | 2026-12-24 02:18 |
-| [Toy Story 1](https://www.youtube.com/playlist?list=PLDEBQDq2sKn4) | 5 | 75 | 2026-12-24 02:18 |
 | [Toy Story 2 (1999)](https://www.youtube.com/playlist?list=PLT8w1Y5MYk68) | 4 | 94 | 2026-12-24 02:18 |
 | [Mulán 1 (1998)](https://www.youtube.com/playlist?list=PLAuVDwqgCVvA) | 3 (ước tính) | 117 | 2026-12-24 02:18 |
 | [La princesa y el sapo](https://www.youtube.com/playlist?list=PLb-ao6p8IJyA) | 3 | 69 | 2026-12-24 02:18 |
