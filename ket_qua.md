@@ -1,15 +1,15 @@
-# Kết quả quét (2026-12-30 01:12)
+# Kết quả quét (2026-12-30 06:49)
 
 34/100 danh sách phát đang có video bị xoá.
 
 | Danh sách phát | Bị xoá | Tổng | Đổi lúc |
 |---|---|---|---|
-| [Toy Story 5](https://www.youtube.com/playlist?list=PLG7wfwDKSm_I) | 70 (ước tính) | 176 | 2026-12-30 01:11 |
-| [Intensamente 2 (2024)](https://www.youtube.com/playlist?list=PLTqRappfcb5M) | 50 | 124 | 2026-12-30 01:11 |
-| [Encanto (2021)](https://www.youtube.com/playlist?list=PLFc00-Zl3aBA) | 48 | 136 | 2026-12-30 01:11 |
-| [Toy Story 1](https://www.youtube.com/playlist?list=PLDEBQDq2sKn4) | 45 | 114 | 2026-12-30 01:11 |
-| [Zootopia 1 (2016)](https://www.youtube.com/playlist?list=PLbZJz_O2DiPc) | 40 | 131 | 2026-12-30 01:11 |
-| [Hotel Transylvania 2 (2015)](https://www.youtube.com/playlist?list=PLQ8f5tv0EG60) | 40 | 133 | 2026-12-30 01:11 |
+| [Toy Story 5](https://www.youtube.com/playlist?list=PLG7wfwDKSm_I) | 130 | 176 | 2026-12-30 06:49 |
+| [Hotel Transylvania 2 (2015)](https://www.youtube.com/playlist?list=PLQ8f5tv0EG60) | 90 | 133 | 2026-12-30 06:49 |
+| [Encanto (2021)](https://www.youtube.com/playlist?list=PLFc00-Zl3aBA) | 58 | 136 | 2026-12-30 06:49 |
+| [Intensamente 2 (2024)](https://www.youtube.com/playlist?list=PLTqRappfcb5M) | 51 | 124 | 2026-12-30 06:49 |
+| [Toy Story 1](https://www.youtube.com/playlist?list=PLDEBQDq2sKn4) | 50 | 114 | 2026-12-30 06:49 |
+| [Zootopia 1 (2016)](https://www.youtube.com/playlist?list=PLbZJz_O2DiPc) | 49 | 131 | 2026-12-30 06:49 |
 | [Coraline Y La Puerta Secreta](https://www.youtube.com/playlist?list=PLVPT1BUAFg3Y) | 37 | 91 | 2026-12-24 02:18 |
 | [La Novia Cadáver](https://www.youtube.com/playlist?list=PLBMEqAxpQLFk) | 31 (ước tính) | 158 | 2026-12-30 01:11 |
 | [El Grinch](https://www.youtube.com/playlist?list=PLb12huOPB4TI) | 11 (ước tính) | 121 | 2026-12-25 06:09 |
