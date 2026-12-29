@@ -1,15 +1,16 @@
-# Kết quả quét (2026-12-29 02:38)
+# Kết quả quét (2026-12-29 09:43)
 
-32/100 danh sách phát đang có video bị xoá.
+33/100 danh sách phát đang có video bị xoá.
 
 | Danh sách phát | Bị xoá | Tổng | Đổi lúc |
 |---|---|---|---|
 | [Toy Story 5](https://www.youtube.com/playlist?list=PLG7wfwDKSm_I) | 70 | 106 | 2026-12-29 02:37 |
 | [Intensamente 2 (2024)](https://www.youtube.com/playlist?list=PLTqRappfcb5M) | 50 | 74 | 2026-12-29 02:37 |
-| [Encanto (2021)](https://www.youtube.com/playlist?list=PLFc00-Zl3aBA) | 38 | 88 | 2026-12-29 02:37 |
+| [Encanto (2021)](https://www.youtube.com/playlist?list=PLFc00-Zl3aBA) | 48 | 88 | 2026-12-29 09:42 |
+| [Toy Story 1](https://www.youtube.com/playlist?list=PLDEBQDq2sKn4) | 45 | 75 | 2026-12-29 09:42 |
+| [Zootopia 1 (2016)](https://www.youtube.com/playlist?list=PLbZJz_O2DiPc) | 40 | 81 | 2026-12-29 09:42 |
 | [Coraline Y La Puerta Secreta](https://www.youtube.com/playlist?list=PLVPT1BUAFg3Y) | 37 | 91 | 2026-12-24 02:18 |
-| [Toy Story 1](https://www.youtube.com/playlist?list=PLDEBQDq2sKn4) | 35 | 75 | 2026-12-29 02:37 |
-| [Zootopia 1 (2016)](https://www.youtube.com/playlist?list=PLbZJz_O2DiPc) | 32 | 81 | 2026-12-29 02:37 |
+| [La Novia Cadáver](https://www.youtube.com/playlist?list=PLBMEqAxpQLFk) | 31 | 127 | 2026-12-29 09:42 |
 | [El Grinch](https://www.youtube.com/playlist?list=PLb12huOPB4TI) | 11 (ước tính) | 121 | 2026-12-25 06:09 |
 | [Toy Story 3](https://www.youtube.com/playlist?list=PLZ6NZkqgYzLQ) | 6 | 91 | 2026-12-24 02:18 |
 | [Toy Story 2 (1999)](https://www.youtube.com/playlist?list=PLT8w1Y5MYk68) | 4 | 94 | 2026-12-24 02:18 |
