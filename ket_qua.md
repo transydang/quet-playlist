@@ -1,25 +1,25 @@
-# Kết quả quét (2026-12-30 19:06)
+# Kết quả quét (2026-12-31 02:49)
 
 34/100 danh sách phát đang có video bị xoá.
 
 | Danh sách phát | Bị xoá | Tổng | Đổi lúc |
 |---|---|---|---|
-| [Toy Story 5](https://www.youtube.com/playlist?list=PLG7wfwDKSm_I) | 140 | 176 | 2026-12-30 11:15 |
-| [Encanto (2021)](https://www.youtube.com/playlist?list=PLFc00-Zl3aBA) | 96 | 136 | 2026-12-30 11:15 |
-| [Intensamente 2 (2024)](https://www.youtube.com/playlist?list=PLTqRappfcb5M) | 90 | 124 | 2026-12-30 11:15 |
-| [Zootopia 1 (2016)](https://www.youtube.com/playlist?list=PLbZJz_O2DiPc) | 90 | 131 | 2026-12-30 11:15 |
-| [Hotel Transylvania 2 (2015)](https://www.youtube.com/playlist?list=PLQ8f5tv0EG60) | 90 | 133 | 2026-12-30 06:49 |
+| [Toy Story 5](https://www.youtube.com/playlist?list=PLG7wfwDKSm_I) | 140 (ước tính) | 246 | 2026-12-31 02:47 |
+| [Intensamente 2 (2024)](https://www.youtube.com/playlist?list=PLTqRappfcb5M) | 100 | 173 | 2026-12-31 02:47 |
+| [Encanto (2021)](https://www.youtube.com/playlist?list=PLFc00-Zl3aBA) | 96 | 184 | 2026-12-31 02:47 |
+| [Zootopia 1 (2016)](https://www.youtube.com/playlist?list=PLbZJz_O2DiPc) | 90 | 181 | 2026-12-31 02:47 |
+| [Hotel Transylvania 2 (2015)](https://www.youtube.com/playlist?list=PLQ8f5tv0EG60) | 90 | 183 | 2026-12-31 02:47 |
 | [Toy Story 1](https://www.youtube.com/playlist?list=PLDEBQDq2sKn4) | 84 | 114 | 2026-12-30 19:05 |
-| [La Novia Cadáver](https://www.youtube.com/playlist?list=PLBMEqAxpQLFk) | 62 | 158 | 2026-12-30 19:05 |
+| [La Novia Cadáver](https://www.youtube.com/playlist?list=PLBMEqAxpQLFk) | 62 (ước tính) | 189 | 2026-12-31 02:48 |
 | [Coraline Y La Puerta Secreta](https://www.youtube.com/playlist?list=PLVPT1BUAFg3Y) | 37 | 91 | 2026-12-24 02:18 |
-| [El Grinch](https://www.youtube.com/playlist?list=PLb12huOPB4TI) | 11 (ước tính) | 121 | 2026-12-25 06:09 |
+| [El Grinch](https://www.youtube.com/playlist?list=PLb12huOPB4TI) | 11 (ước tính) | 133 | 2026-12-31 02:48 |
 | [Toy Story 3](https://www.youtube.com/playlist?list=PLZ6NZkqgYzLQ) | 6 | 91 | 2026-12-30 19:05 |
 | [Toy Story 2 (1999)](https://www.youtube.com/playlist?list=PLT8w1Y5MYk68) | 4 | 94 | 2026-12-30 19:05 |
 | [Mulán 1 (1998)](https://www.youtube.com/playlist?list=PLAuVDwqgCVvA) | 3 (ước tính) | 117 | 2026-12-30 19:05 |
 | [La princesa y el sapo](https://www.youtube.com/playlist?list=PLb-ao6p8IJyA) | 3 | 69 | 2026-12-30 19:06 |
 | [Buscando a Dory (2016)](https://www.youtube.com/playlist?list=PLLCI-WibFywE) | 3 | 64 | 2026-12-30 19:06 |
 | [La Sirenita Ariel](https://www.youtube.com/playlist?list=PLH2p5LIZZtPk) | 3 | 77 | 2026-12-30 19:06 |
-| [Toy Story 4](https://www.youtube.com/playlist?list=PLOn8fJdD0bPI) | 2 | 32 | 2026-12-30 19:05 |
+| [Toy Story 4](https://www.youtube.com/playlist?list=PLOn8fJdD0bPI) | 2 | 62 | 2026-12-31 02:48 |
 | [Frozen](https://www.youtube.com/playlist?list=PLDdLa70xpyVw) | 2 | 66 | 2026-12-30 19:06 |
 | [Cars 1](https://www.youtube.com/playlist?list=PLQJ07Mkgi0hk) | 2 | 83 | 2026-12-30 19:06 |
 | [Un Jefe en Pañales 1](https://www.youtube.com/playlist?list=PLdv4r-wM95Zc) | 1 | 70 | 2026-12-30 19:05 |
