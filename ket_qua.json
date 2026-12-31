@@ -1,16 +1,16 @@
 {
  "phien_ban": 1,
- "cap_nhat_luc": "2026-12-31 07:46",
+ "cap_nhat_luc": "2026-12-31 14:35",
  "so_playlist": 100,
  "playlists": {
   "PLTqRappfcb5M": {
    "ten": "Intensamente 2 (2024)",
-   "bi_xoa": 129,
+   "bi_xoa": 149,
    "uoc_tinh": false,
    "tong": 173,
-   "con_hien": 44,
+   "con_hien": 24,
    "link": "https://www.youtube.com/playlist?list=PLTqRappfcb5M",
-   "thay_doi_luc": "2026-12-31 07:45"
+   "thay_doi_luc": "2026-12-31 14:34"
   },
   "PLBeRRoAUKjGo": {
    "ten": "El rey leon 2019",
@@ -41,21 +41,21 @@
   },
   "PLbZJz_O2DiPc": {
    "ten": "Zootopia 1 (2016)",
-   "bi_xoa": 130,
+   "bi_xoa": 140,
    "uoc_tinh": false,
    "tong": 181,
-   "con_hien": 51,
+   "con_hien": 41,
    "link": "https://www.youtube.com/playlist?list=PLbZJz_O2DiPc",
-   "thay_doi_luc": "2026-12-31 07:45"
+   "thay_doi_luc": "2026-12-31 14:34"
   },
   "PLFc00-Zl3aBA": {
    "ten": "Encanto (2021)",
-   "bi_xoa": 116,
+   "bi_xoa": 144,
    "uoc_tinh": false,
    "tong": 184,
-   "con_hien": 68,
+   "con_hien": 40,
    "link": "https://www.youtube.com/playlist?list=PLFc00-Zl3aBA",
-   "thay_doi_luc": "2026-12-31 07:45"
+   "thay_doi_luc": "2026-12-31 14:34"
   },
   "PLDEBQDq2sKn4": {
    "ten": "Toy Story 1",
@@ -176,12 +176,12 @@
   },
   "PLBMEqAxpQLFk": {
    "ten": "La Novia Cadáver",
-   "bi_xoa": 62,
-   "uoc_tinh": true,
+   "bi_xoa": 93,
+   "uoc_tinh": false,
    "tong": 189,
-   "con_hien": 127,
+   "con_hien": 96,
    "link": "https://www.youtube.com/playlist?list=PLBMEqAxpQLFk",
-   "thay_doi_luc": "2026-12-31 02:48"
+   "thay_doi_luc": "2026-12-31 14:34"
   },
   "PLL4jrJNKkdys": {
    "ten": "GOAT: La cabra que cambió el juego (2026)",
