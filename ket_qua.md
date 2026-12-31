@@ -1,6 +1,6 @@
-# Kết quả quét (2026-12-31 14:35)
+# Kết quả quét (2026-12-31 22:54)
 
-34/100 danh sách phát đang có video bị xoá.
+35/100 danh sách phát đang có video bị xoá.
 
 | Danh sách phát | Bị xoá | Tổng | Đổi lúc |
 |---|---|---|---|
@@ -8,9 +8,10 @@
 | [Encanto (2021)](https://www.youtube.com/playlist?list=PLFc00-Zl3aBA) | 144 | 184 | 2026-12-31 14:34 |
 | [Toy Story 5](https://www.youtube.com/playlist?list=PLG7wfwDKSm_I) | 140 (ước tính) | 246 | 2026-12-31 02:47 |
 | [Zootopia 1 (2016)](https://www.youtube.com/playlist?list=PLbZJz_O2DiPc) | 140 | 181 | 2026-12-31 14:34 |
+| [Hotel Transylvania 2 (2015)](https://www.youtube.com/playlist?list=PLQ8f5tv0EG60) | 138 | 183 | 2026-12-31 22:53 |
 | [La Novia Cadáver](https://www.youtube.com/playlist?list=PLBMEqAxpQLFk) | 93 | 189 | 2026-12-31 14:34 |
-| [Hotel Transylvania 2 (2015)](https://www.youtube.com/playlist?list=PLQ8f5tv0EG60) | 90 | 183 | 2026-12-31 02:47 |
 | [Toy Story 1](https://www.youtube.com/playlist?list=PLDEBQDq2sKn4) | 84 | 114 | 2026-12-30 19:05 |
+| [Luca](https://www.youtube.com/playlist?list=PLfcWoRCV5UHA) | 50 | 91 | 2026-12-31 22:53 |
 | [Coraline Y La Puerta Secreta](https://www.youtube.com/playlist?list=PLVPT1BUAFg3Y) | 37 | 91 | 2026-12-24 02:18 |
 | [El Grinch](https://www.youtube.com/playlist?list=PLb12huOPB4TI) | 11 (ước tính) | 133 | 2026-12-31 02:48 |
 | [Toy Story 3](https://www.youtube.com/playlist?list=PLZ6NZkqgYzLQ) | 6 | 91 | 2026-12-30 19:05 |
