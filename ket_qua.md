@@ -1,13 +1,13 @@
-# Kết quả quét (2026-12-31 02:49)
+# Kết quả quét (2026-12-31 07:46)
 
 34/100 danh sách phát đang có video bị xoá.
 
 | Danh sách phát | Bị xoá | Tổng | Đổi lúc |
 |---|---|---|---|
 | [Toy Story 5](https://www.youtube.com/playlist?list=PLG7wfwDKSm_I) | 140 (ước tính) | 246 | 2026-12-31 02:47 |
-| [Intensamente 2 (2024)](https://www.youtube.com/playlist?list=PLTqRappfcb5M) | 100 | 173 | 2026-12-31 02:47 |
-| [Encanto (2021)](https://www.youtube.com/playlist?list=PLFc00-Zl3aBA) | 96 | 184 | 2026-12-31 02:47 |
-| [Zootopia 1 (2016)](https://www.youtube.com/playlist?list=PLbZJz_O2DiPc) | 90 | 181 | 2026-12-31 02:47 |
+| [Zootopia 1 (2016)](https://www.youtube.com/playlist?list=PLbZJz_O2DiPc) | 130 | 181 | 2026-12-31 07:45 |
+| [Intensamente 2 (2024)](https://www.youtube.com/playlist?list=PLTqRappfcb5M) | 129 | 173 | 2026-12-31 07:45 |
+| [Encanto (2021)](https://www.youtube.com/playlist?list=PLFc00-Zl3aBA) | 116 | 184 | 2026-12-31 07:45 |
 | [Hotel Transylvania 2 (2015)](https://www.youtube.com/playlist?list=PLQ8f5tv0EG60) | 90 | 183 | 2026-12-31 02:47 |
 | [Toy Story 1](https://www.youtube.com/playlist?list=PLDEBQDq2sKn4) | 84 | 114 | 2026-12-30 19:05 |
 | [La Novia Cadáver](https://www.youtube.com/playlist?list=PLBMEqAxpQLFk) | 62 (ước tính) | 189 | 2026-12-31 02:48 |
