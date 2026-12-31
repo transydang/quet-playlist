@@ -1,20 +1,15 @@
-# Kết quả quét (2026-12-31 22:54)
+# Kết quả quét (2027-01-01 04:40)
 
-35/100 danh sách phát đang có video bị xoá.
+30/100 danh sách phát đang có video bị xoá.
 
 | Danh sách phát | Bị xoá | Tổng | Đổi lúc |
 |---|---|---|---|
-| [Intensamente 2 (2024)](https://www.youtube.com/playlist?list=PLTqRappfcb5M) | 149 | 173 | 2026-12-31 14:34 |
-| [Encanto (2021)](https://www.youtube.com/playlist?list=PLFc00-Zl3aBA) | 144 | 184 | 2026-12-31 14:34 |
 | [Toy Story 5](https://www.youtube.com/playlist?list=PLG7wfwDKSm_I) | 140 (ước tính) | 246 | 2026-12-31 02:47 |
-| [Zootopia 1 (2016)](https://www.youtube.com/playlist?list=PLbZJz_O2DiPc) | 140 | 181 | 2026-12-31 14:34 |
-| [Hotel Transylvania 2 (2015)](https://www.youtube.com/playlist?list=PLQ8f5tv0EG60) | 138 | 183 | 2026-12-31 22:53 |
-| [La Novia Cadáver](https://www.youtube.com/playlist?list=PLBMEqAxpQLFk) | 93 | 189 | 2026-12-31 14:34 |
-| [Toy Story 1](https://www.youtube.com/playlist?list=PLDEBQDq2sKn4) | 84 | 114 | 2026-12-30 19:05 |
-| [Luca](https://www.youtube.com/playlist?list=PLfcWoRCV5UHA) | 50 | 91 | 2026-12-31 22:53 |
+| [Hotel Transylvania 2 (2015)](https://www.youtube.com/playlist?list=PLQ8f5tv0EG60) | 140 (ước tính) | 223 | 2027-01-01 04:39 |
+| [GOAT: La cabra que cambió el juego (2026)](https://www.youtube.com/playlist?list=PLL4jrJNKkdys) | 50 | 104 | 2027-01-01 04:39 |
 | [Coraline Y La Puerta Secreta](https://www.youtube.com/playlist?list=PLVPT1BUAFg3Y) | 37 | 91 | 2026-12-24 02:18 |
-| [El Grinch](https://www.youtube.com/playlist?list=PLb12huOPB4TI) | 11 (ước tính) | 133 | 2026-12-31 02:48 |
 | [Toy Story 3](https://www.youtube.com/playlist?list=PLZ6NZkqgYzLQ) | 6 | 91 | 2026-12-30 19:05 |
+| [Toy Story 1](https://www.youtube.com/playlist?list=PLDEBQDq2sKn4) | 5 | 75 | 2027-01-01 04:39 |
 | [Toy Story 2 (1999)](https://www.youtube.com/playlist?list=PLT8w1Y5MYk68) | 4 | 94 | 2026-12-30 19:05 |
 | [Mulán 1 (1998)](https://www.youtube.com/playlist?list=PLAuVDwqgCVvA) | 3 (ước tính) | 117 | 2026-12-30 19:05 |
 | [La princesa y el sapo](https://www.youtube.com/playlist?list=PLb-ao6p8IJyA) | 3 | 69 | 2026-12-30 19:06 |

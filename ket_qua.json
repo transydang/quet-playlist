@@ -1,16 +1,16 @@
 {
  "phien_ban": 1,
- "cap_nhat_luc": "2026-12-31 22:54",
+ "cap_nhat_luc": "2027-01-01 04:40",
  "so_playlist": 100,
  "playlists": {
   "PLTqRappfcb5M": {
    "ten": "Intensamente 2 (2024)",
-   "bi_xoa": 149,
+   "bi_xoa": 0,
    "uoc_tinh": false,
-   "tong": 173,
-   "con_hien": 24,
+   "tong": 74,
+   "con_hien": 74,
    "link": "https://www.youtube.com/playlist?list=PLTqRappfcb5M",
-   "thay_doi_luc": "2026-12-31 14:34"
+   "thay_doi_luc": "2027-01-01 04:39"
   },
   "PLBeRRoAUKjGo": {
    "ten": "El rey leon 2019",
@@ -41,30 +41,30 @@
   },
   "PLbZJz_O2DiPc": {
    "ten": "Zootopia 1 (2016)",
-   "bi_xoa": 140,
+   "bi_xoa": 0,
    "uoc_tinh": false,
-   "tong": 181,
-   "con_hien": 41,
+   "tong": 91,
+   "con_hien": 91,
    "link": "https://www.youtube.com/playlist?list=PLbZJz_O2DiPc",
-   "thay_doi_luc": "2026-12-31 14:34"
+   "thay_doi_luc": "2027-01-01 04:39"
   },
   "PLFc00-Zl3aBA": {
    "ten": "Encanto (2021)",
-   "bi_xoa": 144,
+   "bi_xoa": 0,
    "uoc_tinh": false,
-   "tong": 184,
-   "con_hien": 40,
+   "tong": 88,
+   "con_hien": 88,
    "link": "https://www.youtube.com/playlist?list=PLFc00-Zl3aBA",
-   "thay_doi_luc": "2026-12-31 14:34"
+   "thay_doi_luc": "2027-01-01 04:39"
   },
   "PLDEBQDq2sKn4": {
    "ten": "Toy Story 1",
-   "bi_xoa": 84,
+   "bi_xoa": 5,
    "uoc_tinh": false,
-   "tong": 114,
-   "con_hien": 30,
+   "tong": 75,
+   "con_hien": 70,
    "link": "https://www.youtube.com/playlist?list=PLDEBQDq2sKn4",
-   "thay_doi_luc": "2026-12-30 19:05"
+   "thay_doi_luc": "2027-01-01 04:39"
   },
   "PLKgMX0zWXXF8": {
    "ten": "Super Mario Galaxy La Película (2026)",
@@ -104,12 +104,12 @@
   },
   "PLQ8f5tv0EG60": {
    "ten": "Hotel Transylvania 2 (2015)",
-   "bi_xoa": 138,
-   "uoc_tinh": false,
-   "tong": 183,
-   "con_hien": 45,
+   "bi_xoa": 140,
+   "uoc_tinh": true,
+   "tong": 223,
+   "con_hien": 83,
    "link": "https://www.youtube.com/playlist?list=PLQ8f5tv0EG60",
-   "thay_doi_luc": "2026-12-31 22:53"
+   "thay_doi_luc": "2027-01-01 04:39"
   },
   "PLPk1_2MxWp7k": {
    "ten": "Hotel Transylvania 3",
@@ -124,10 +124,10 @@
    "ten": "Hotel Transylvania 1 (2012)",
    "bi_xoa": 0,
    "uoc_tinh": false,
-   "tong": 67,
-   "con_hien": 67,
+   "tong": 77,
+   "con_hien": 77,
    "link": "https://www.youtube.com/playlist?list=PLAlEbfdr-sT4",
-   "thay_doi_luc": "2026-12-29 02:37"
+   "thay_doi_luc": "2027-01-01 04:39"
   },
   "PLGH8TX1pKqB0": {
    "ten": "Megamente (2010)",
@@ -176,21 +176,21 @@
   },
   "PLBMEqAxpQLFk": {
    "ten": "La Novia Cadáver",
-   "bi_xoa": 93,
+   "bi_xoa": 0,
    "uoc_tinh": false,
-   "tong": 189,
-   "con_hien": 96,
+   "tong": 127,
+   "con_hien": 127,
    "link": "https://www.youtube.com/playlist?list=PLBMEqAxpQLFk",
-   "thay_doi_luc": "2026-12-31 14:34"
+   "thay_doi_luc": "2027-01-01 04:39"
   },
   "PLL4jrJNKkdys": {
    "ten": "GOAT: La cabra que cambió el juego (2026)",
-   "bi_xoa": 0,
+   "bi_xoa": 50,
    "uoc_tinh": false,
    "tong": 104,
-   "con_hien": 104,
+   "con_hien": 54,
    "link": "https://www.youtube.com/playlist?list=PLL4jrJNKkdys",
-   "thay_doi_luc": "2026-12-29 02:37"
+   "thay_doi_luc": "2027-01-01 04:39"
   },
   "PLZ6NZkqgYzLQ": {
    "ten": "Toy Story 3",
@@ -212,12 +212,12 @@
   },
   "PLfcWoRCV5UHA": {
    "ten": "Luca",
-   "bi_xoa": 50,
+   "bi_xoa": 0,
    "uoc_tinh": false,
    "tong": 91,
-   "con_hien": 41,
+   "con_hien": 91,
    "link": "https://www.youtube.com/playlist?list=PLfcWoRCV5UHA",
-   "thay_doi_luc": "2026-12-31 22:53"
+   "thay_doi_luc": "2027-01-01 04:39"
   },
   "PLRpJlDZKihtM": {
    "ten": "Los Croods 1",
@@ -239,12 +239,12 @@
   },
   "PLb12huOPB4TI": {
    "ten": "El Grinch",
-   "bi_xoa": 11,
-   "uoc_tinh": true,
-   "tong": 133,
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 122,
    "con_hien": 122,
    "link": "https://www.youtube.com/playlist?list=PLb12huOPB4TI",
-   "thay_doi_luc": "2026-12-31 02:48"
+   "thay_doi_luc": "2027-01-01 04:39"
   },
   "PLL2qnfffIh80": {
    "ten": "Zootopia 2",
