@@ -1,16 +1,16 @@
 {
  "phien_ban": 1,
- "cap_nhat_luc": "2027-01-01 04:40",
+ "cap_nhat_luc": "2027-01-01 09:21",
  "so_playlist": 100,
  "playlists": {
   "PLTqRappfcb5M": {
    "ten": "Intensamente 2 (2024)",
-   "bi_xoa": 0,
+   "bi_xoa": 40,
    "uoc_tinh": false,
    "tong": 74,
-   "con_hien": 74,
+   "con_hien": 34,
    "link": "https://www.youtube.com/playlist?list=PLTqRappfcb5M",
-   "thay_doi_luc": "2027-01-01 04:39"
+   "thay_doi_luc": "2027-01-01 09:20"
   },
   "PLBeRRoAUKjGo": {
    "ten": "El rey leon 2019",
@@ -23,12 +23,12 @@
   },
   "PLG7wfwDKSm_I": {
    "ten": "Toy Story 5",
-   "bi_xoa": 140,
-   "uoc_tinh": true,
-   "tong": 246,
-   "con_hien": 106,
+   "bi_xoa": 30,
+   "uoc_tinh": false,
+   "tong": 106,
+   "con_hien": 76,
    "link": "https://www.youtube.com/playlist?list=PLG7wfwDKSm_I",
-   "thay_doi_luc": "2026-12-31 02:47"
+   "thay_doi_luc": "2027-01-01 09:20"
   },
   "PLdv4r-wM95Zc": {
    "ten": "Un Jefe en Pañales 1",
@@ -41,30 +41,30 @@
   },
   "PLbZJz_O2DiPc": {
    "ten": "Zootopia 1 (2016)",
-   "bi_xoa": 0,
+   "bi_xoa": 20,
    "uoc_tinh": false,
    "tong": 91,
-   "con_hien": 91,
+   "con_hien": 71,
    "link": "https://www.youtube.com/playlist?list=PLbZJz_O2DiPc",
-   "thay_doi_luc": "2027-01-01 04:39"
+   "thay_doi_luc": "2027-01-01 09:20"
   },
   "PLFc00-Zl3aBA": {
    "ten": "Encanto (2021)",
-   "bi_xoa": 0,
+   "bi_xoa": 20,
    "uoc_tinh": false,
    "tong": 88,
-   "con_hien": 88,
+   "con_hien": 68,
    "link": "https://www.youtube.com/playlist?list=PLFc00-Zl3aBA",
-   "thay_doi_luc": "2027-01-01 04:39"
+   "thay_doi_luc": "2027-01-01 09:20"
   },
   "PLDEBQDq2sKn4": {
    "ten": "Toy Story 1",
-   "bi_xoa": 5,
+   "bi_xoa": 25,
    "uoc_tinh": false,
    "tong": 75,
-   "con_hien": 70,
+   "con_hien": 50,
    "link": "https://www.youtube.com/playlist?list=PLDEBQDq2sKn4",
-   "thay_doi_luc": "2027-01-01 04:39"
+   "thay_doi_luc": "2027-01-01 09:20"
   },
   "PLKgMX0zWXXF8": {
    "ten": "Super Mario Galaxy La Película (2026)",
@@ -104,12 +104,12 @@
   },
   "PLQ8f5tv0EG60": {
    "ten": "Hotel Transylvania 2 (2015)",
-   "bi_xoa": 140,
-   "uoc_tinh": true,
-   "tong": 223,
+   "bi_xoa": 0,
+   "uoc_tinh": false,
+   "tong": 83,
    "con_hien": 83,
    "link": "https://www.youtube.com/playlist?list=PLQ8f5tv0EG60",
-   "thay_doi_luc": "2027-01-01 04:39"
+   "thay_doi_luc": "2027-01-01 09:20"
   },
   "PLPk1_2MxWp7k": {
    "ten": "Hotel Transylvania 3",
